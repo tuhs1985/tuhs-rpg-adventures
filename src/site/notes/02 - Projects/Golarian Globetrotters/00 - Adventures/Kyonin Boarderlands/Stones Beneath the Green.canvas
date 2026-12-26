@@ -26,6 +26,7 @@
 			</feMerge>
 		</filter></defs><path d="M -191 71.5 C -73.50548948993405 71.5, -17.49451051006595 31.5, 100 31.5" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="068550d2a41d9c58"  marker-end="url(#arrow-vartextmuted)" />
 <path d="M 300 260 C 300 310, 300 310, 300 360" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="8fcb4d959a7a6c99"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M 500 31.5 C 550 31.5, 550 33, 600 33" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="60070ce5de0047bc"  marker-end="url(#arrow-vartextmuted)" /><text x="550" y="32.25" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">Session 3 (planned)</text>
 		</svg>
 		<div class="canvas-node canvas-node-file " data-node-id="b6bf6a9012417f53" data-file-path="02 - Projects/Golarian Globetrotters/00 - Adventures/Kyonin Boarderlands/Stones Beneath the Green.md" style="transform: translate(-591px, -197px); width: 400px; height: 537px; ">
 	<div class="canvas-node-label">Stones Beneath the Green</div>
@@ -47,6 +48,14 @@
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-rendered">
 			<div class="canvas-node-text-content" data-markdown="VW5sb2NrczogTGV2ZWwgMSBNaW5pbmcgSm9icy4gIFBsYXllcnMgbWF5IGVhcm4gaW5jb21lIGZvciB0aGlzIGpvYiB0eXBlIHdpdGhvdXQgbG9va2luZyBmb3Igd29yaw=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="bc288a5dbea54709" data-file-path="02 - Projects/Golarian Globetrotters/00 - Adventures/Kyonin Boarderlands/Echoes in the Stone.md" style="transform: translate(600px, -197px); width: 400px; height: 460px; ">
+	<div class="canvas-node-label">Echoes in the Stone</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/02-projects/golarian-globetrotters/00-adventures/kyonin-boarderlands/echoes-in-the-stone//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>

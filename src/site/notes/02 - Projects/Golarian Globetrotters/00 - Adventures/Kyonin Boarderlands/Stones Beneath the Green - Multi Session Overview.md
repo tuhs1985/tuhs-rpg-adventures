@@ -8,3 +8,7 @@
 [[02 - Projects/Golarian Globetrotters/00 - Adventures/Kyonin Boarderlands/Stones Beneath the Green\|Stones Beneath the Green]]
 
 [[02 - Projects/Golarian Globetrotters/00 - Adventures/Kyonin Boarderlands/Bound in Iron\|Bound in Iron]]
+
+## Planned
+
+- Session 3: [[02 - Projects/Golarian Globetrotters/00 - Adventures/Kyonin Boarderlands/Echoes in the Stone\|Echoes in the Stone]] (pitch)
