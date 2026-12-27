@@ -14,13 +14,13 @@
 ---
 
 **Hooks**
-- Alistair Hawthorne III, a Taldan arcane theorist and level 1 Imperial Sorcerer, is recruiting level 1–2 adventurers for a follow-up expedition.
+- The original survey and the ward’s resonance give the party leads to pursue. If Alistair Hawthorne III is present, ask his player whether either lead interests him.
 - Miners report movement in the stone. New shafts have reached natural fissures and creatures from deeper caverns.
 
 ---
 
 **Scenario**  
-Nearly nine months after work resumed at Granitevein's mining claim west of Riverspire, the mine has expanded and the protective ward remains effective. No further fey attacks have been reported. Alistair wants to inspect the ward's resonance, revisit the Sky Citadel road markings, and investigate movement deeper below.
+Nearly nine months after work resumed at Granitevein's mining claim west of Riverspire, the mine has expanded and the protective ward remains effective. No further fey attacks have been reported. The party can inspect the ward's resonance, revisit the Sky Citadel road markings, or investigate movement deeper below.
 
 **Continuity**  
 [[Stones Beneath the Green]] established the survey and the claim. [[Bound in Iron]] secured the site with a functioning [[Warding the Claim|ward]]. **Real-world play date:** The preceding adventure was run in March 2026.  
@@ -34,26 +34,28 @@ Nearly nine months after work resumed at Granitevein's mining claim west of Rive
 3. **Active Workings.** A miner or foreman explains recent progress and guides the party to a passage closed after cave scorpions entered through newly exposed fissures.
 4. **Lower Workings.** Open with broken crystals and movement in the rock. Give the party time to investigate, then have the territorial sod hound emerge and warn the party away before attacking.
 5. **Dwarven Construction.** A small patch of fitted masonry is visible in the excavation face, with most of the structure still buried. Comparing it to the survey markings suggests the old dwarven tradeway is nearby. The physical discovery is available regardless of earlier checks. Magical currents extend beyond the excavation face and persist after the sod hound is driven off or defeated. Their source remains unknown.
-6. **Report to Rurik.** Ask the players what they report and which part of the excavation face they recommend opening next. Rurik marks their recommended section for careful work. Alistair remains interested in the magical concentration, and Rurik sees commercial potential in the tradeway. End the session with Rurik marking the work area.
+6. **Optional Debrief with Rurik.** Rurik is available if any character wants to talk. Let each player decide whether to take part, what to share, and whether to offer a recommendation. If Rurik learns about the masonry and sees a promising place to start, he may mark it for careful excavation. The magical concentration remains unexplained. Close on the conversation if it happens, or on the party leaving the lower workings.
 
 ---
 
 **Objectives**
 - Check the ward and assess its resonance.
 - Clear the scorpion passage so miners can resume work there.
-- Investigate the lower chamber, identify the masonry, and report back.
+- Investigate the lower chamber and identify the masonry. Rurik is available for anyone who chooses to share their findings.
 
 ---
 
 **Notable NPCs**
 - [[Rurik Granitevein]] — Mine owner and expedition contact.
-- **Alistair Hawthorne III** — Player mission requester and arcane investigator.
 - **Miner or foreman** — Guide through the active workings.
+
+**Player Character**
+- **Alistair Hawthorne III** — Taldan arcane theorist and level 1 Imperial Sorcerer.
 
 ---
 
 **Posting on the Job Board**  
-> Since Rurik Granitevein's claim west of Riverspire resumed operations earlier this year, rumors linger about the Sky Citadel road markings found inside—and the unexplained movement deeper in the stone reported after the protective ward locked into place. Taldan arcane theorist Alistair Hawthorne III (Level 1 Imperial Sorcerer) is looking to gather a small group of Level 1–2 adventurers to follow up on Rurik's survey, inspect the ward's resonance, and investigate what is stirring deeper below.
+> Since Rurik Granitevein's claim west of Riverspire resumed operations earlier this year, rumors linger about the Sky Citadel road markings found inside—and the unexplained movement deeper in the stone reported after the protective ward locked into place. A small group of level 1–2 adventurers could follow up on Rurik's survey, inspect the ward's resonance, and investigate what is stirring deeper below.
 
 ---
 
@@ -74,7 +76,7 @@ Nearly nine months after work resumed at Granitevein's mining claim west of Rive
 
 **Rewards & Follow-Ups**
 - Routine ward maintenance remains available as a future campaign hook.
-- Pending Session 3's actual outcome, careful excavation can expose more masonry between adventures and eventually uncover a sealed dwarven door.
+- If Rurik learns about the masonry and has enough information to begin excavation, careful work between adventures can expose more stonework and eventually uncover a sealed dwarven door.
 - Keep the door out of Session 3. Session 4 can investigate the door and surviving tradeway after it is discovered.
 ```
 
